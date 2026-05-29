@@ -1,0 +1,244 @@
+[
+  {
+    "id": "automatic-water-level-controller",
+    "slug": "automatic-water-level-controller",
+    "title": "Automatic Water Level Controller",
+    "h1Heading": "Automatic Water Level Controller",
+    "seoMetaTitle": "Automatic Water Level Controller for Water Tanks | Auto Pump Controller | SKM Technologies",
+    "seoMetaDescription": "SKM Technologies Automatic Water Level Controller automatically manages water pumps, prevents tank overflow, conserves water, and ensures reliable operation. Easy installation, durable design, and suitable for homes, apartments, commercial buildings, and industries.",
+    "seoKeywords": "automatic water level controller, water level controller, automatic pump controller, water tank automation, tank overflow controller, water level indicator, water motor controller, overhead tank controller, water conservation system, automatic water pump switch, water automation system, smart water controller, water tank monitoring system, industrial water controller, residential water controller",
+    "openGraphTitle": "Automatic Water Level Controller | Smart Water Automation by SKM Technologies",
+    "openGraphDescription": "Prevent tank overflow and automate water pump operations with SKM Technologies Automatic Water Level Controller. Durable, reliable and easy to install.",
+    "image": "/products/water_level_controller.jpeg",
+    "description": "The SKM Technologies Automatic Water Level Controller is an intelligent water management solution designed to automate pump operations and maintain optimal water levels in overhead and underground tanks. The system automatically starts and stops the motor based on water levels, preventing overflow, reducing water wastage, and eliminating the need for manual monitoring.\n\nBuilt with durable hardware and engineered for long-term reliability, this controller is suitable for residential buildings, apartments, commercial establishments, schools, hospitals, hotels, and industrial facilities.",
+    "featuresTitle": "Features of Automatic Water Level Controller",
+    "features": [
+      "Automatic Motor & Pump Switching",
+      "Prevents Tank Overflow",
+      "Water Conservation Technology",
+      "Durable & Reliable Hardware",
+      "Easy Installation & Maintenance",
+      "Suitable for Overhead & Underground Tanks",
+      "Compatible with Residential & Commercial Applications",
+      "Reduces Manual Intervention",
+      "Improves Pump Efficiency",
+      "Long Operational Life"
+    ],
+    "howItWorksTitle": "How Automatic Water Level Controllers Work",
+    "howItWorks": [
+      "The system utilizes advanced level sensors positioned inside your water tanks (overhead and underground).",
+      "When the water level in the overhead tank falls below a pre-set 'Low' threshold, the controller sends an automated start trigger to the pump controller.",
+      "The pump automatically switches on and begins filling the tank.",
+      "Once the water reaches the pre-set 'High' threshold, the controller cuts off the circuit to shut down the pump immediately, preventing any overflow.",
+      "It also monitors the underground tank level to ensure the pump does not run dry if the supply source is depleted."
+    ],
+    "benefitsTitle": "Benefits of Water Pump Automation",
+    "benefits": [
+      "Zero Water Wastage: Complete elimination of tank overflows saves thousands of liters of clean water daily.",
+      "Energy Conservation: Shutting off the pump exactly when needed prevents unnecessary electricity consumption.",
+      "Pump Lifespan Protection: Failsafe sensors prevent dry running, which is the leading cause of motor burnout.",
+      "Complete Peace of Mind: Removes the need for constant manual monitoring and timing of water pumps."
+    ],
+    "applicationsTitle": "Applications of Automatic Water Level Controllers",
+    "applications": [
+      "Residential Properties: Single-family homes, multi-story duplexes, and villas.",
+      "Apartment Complexes: Large societies requiring scheduled multi-pump coordination.",
+      "Commercial Establishments: Malls, corporate offices, and warehouses.",
+      "Institutional Facilities: Schools, colleges, hospitals, and hotels.",
+      "Industrial Plants: Factories requiring continuous water supply for manufacturing processes."
+    ],
+    "whyChooseTitle": "Why Choose SKM Technologies",
+    "whyChoose": [
+      "Engineered Precision: Developed by seasoned automation experts with premium-grade relays and microcontrollers.",
+      "Durable Construction: Heavy-duty ABS enclosure and industrial sensors designed for long operational life.",
+      "Professional Service: Dedicated team for quick installation, cabling, and ongoing maintenance.",
+      "Prompt Support: 24/7 technical assistance and quick SLA response times."
+    ],
+    "specs": [
+      { "label": "Voltage", "val": "220-240V AC", "icon": "bolt" },
+      { "label": "Sensor Type", "val": "Magnetic Float / Stainless Steel Sensors", "icon": "sensors" },
+      { "label": "Capacity", "val": "Supports up to 2 HP Motors directly", "icon": "speed" },
+      { "label": "Mounting", "val": "Wall Mountable ABS Enclosure", "icon": "grid_view" }
+    ]
+  },
+  {
+    "id": "automatic-pump-controller",
+    "slug": "automatic-pump-controller",
+    "title": "Automatic Pump Controller",
+    "h1Heading": "Automatic Pump Controller",
+    "seoMetaTitle": "Automatic Pump Controller for Pipelines | Intelligent Flow Switch | SKM Technologies",
+    "seoMetaDescription": "SKM Technologies Automatic Pump Controller automatically switches water pumps on flow detection and closures, maintaining steady water pressure across lines.",
+    "seoKeywords": "automatic pump controller, pump automation, pipeline pressure control, pipeline flow switch, pressure booster controller, smart water pump controller, home water booster",
+    "openGraphTitle": "Automatic Pump Controller by SKM Technologies",
+    "openGraphDescription": "Intelligent pressure and flow-sensing controller for residential and industrial water booster pumps.",
+    "image": "/products/auto_pump_controller.jpeg",
+    "description": "Designed for pipeline automation, the SKM Technologies Automatic Pump Controller senses line pressure and flow velocity to switch pumps on and off automatically when taps are opened or closed. Featuring complete dry run defense to protect against pipeline depletion.\n\nBuilt with premium-grade pressure-sensing diaphragms and robust electronics, this controller maintains constant pipeline pressure, preventing plumbing anomalies and eliminating manual motor operations entirely.",
+    "featuresTitle": "Features of Automatic Pump Controller",
+    "features": [
+      "Pressure-Sensing Flow Relays",
+      "Automatic Shut-Off on Tap Closure",
+      "Built-in Dry-Run Defense Systems",
+      "Clear LED Operational Status Panel",
+      "No Manual Calibration Required",
+      "Maintains Constant Line Pressure",
+      "Prevents Frequent Motor Cycling",
+      "Corrosion-Resistant Diaphragms",
+      "Suitable for Boosters & Pipelines",
+      "IP65 Weatherproof Construction"
+    ],
+    "howItWorksTitle": "How Automatic Pump Controllers Work",
+    "howItWorks": [
+      "The pump controller is installed directly on the outlet nozzle or water pipeline of your pressure pump.",
+      "It senses the baseline water pressure and holds it inside the plumbing loop.",
+      "When any faucet or water tap is opened, water flow begins and line pressure drops.",
+      "The controller immediately detects this flow drop and switches the pump motor on to boost pipeline pressure.",
+      "When the faucet is closed, flow stops, and the controller runs the pump for a brief delay to pressurize the line before switching it off."
+    ],
+    "benefitsTitle": "Benefits of Water Pump Automation",
+    "benefits": [
+      "Constant Water Pressure: Steady flow for luxury showers, washing machines, and industrial pipelines.",
+      "Instant Flow Activation: Open any tap, and water starts boosting automatically with zero human effort.",
+      "Dry-Run Pump Safety: Halts the motor if no flow is detected for 15 seconds, preventing major burnouts.",
+      "Leakage Alert Safeguard: Auto-cuts power if it detects frequent anomalous cycles caused by plumbing leaks."
+    ],
+    "applicationsTitle": "Applications of Automatic Pump Controllers",
+    "applications": [
+      "Domestic Boosters: Supplies high pressure to modern bathrooms, kitchens, and gardening taps.",
+      "Commercial Establishments: Stable pipeline supply across office grids, cafes, and hotels.",
+      "Automated Irrigation: Controls pressure pumps for scheduled lawn sprinklers and farm drip tubes.",
+      "Process Industries: Regulates pressure for fluid processing plants requiring constant velocities."
+    ],
+    "whyChooseTitle": "Why Choose SKM Technologies",
+    "whyChoose": [
+      "Premium Relays: Heavy-duty magnetic relays engineered for over 100,000 switching operations.",
+      "Outdoor Ready: IP65 dust and waterproof ABS shell suitable for open terrace or lawn pump sites.",
+      "Installation Experts: Certified on-site technicians coordinate standard cabling and check line leakages."
+    ],
+    "specs": [
+      { "label": "Voltage", "val": "220-240V AC", "icon": "bolt" },
+      { "label": "Max Pressure", "val": "10 Bar (145 PSI)", "icon": "speed" },
+      { "label": "Port Size", "val": "1 inch (25mm) Male BSP", "icon": "grid_view" },
+      { "label": "Max Power", "val": "1.5 HP Motor Support", "icon": "power" }
+    ]
+  },
+  {
+    "id": "digital-level-indicator",
+    "slug": "digital-level-indicator",
+    "title": "Digital Water Level Indicator",
+    "h1Heading": "Digital Water Level Indicator",
+    "seoMetaTitle": "Digital Water Level Indicator for Water Tanks | Depth Sensors | SKM Technologies",
+    "seoMetaDescription": "SKM Technologies Digital Water Level Indicator displays real-time depth ratios on bright LED panels, featuring multi-point alarms for home and sump tanks.",
+    "seoKeywords": "water level indicator, led tank level indicator, water level gauge, tank level sensor, sumps depth gauge, overhead water level indicator, digital liquid level indicator",
+    "openGraphTitle": "Digital Water Level Indicator | SKM Technologies",
+    "openGraphDescription": "Real-time liquid depth indicators and high/low alarms for standard tanks and reservoirs.",
+    "image": "/products/digital_level_indicator.jpeg",
+    "description": "The SKM Technologies Digital Water Level Indicator displays liquid level ratios in real-time using clear LED panels. Ideal for plant managers and homeowners who want exact depth metrics without opening tank lids.\n\nEquipped with safe, low-voltage non-corrosive probes, this indicator continuously monitors water levels and alerts the user at critical depletion or overflow states, helping coordinate manual or automated pumping cycles efficiently.",
+    "featuresTitle": "Features of Digital Level Indicator",
+    "features": [
+      "High-Legibility LED Bar Graph Display",
+      "Real-Time Depth Ratio Gauges (20% - 100%)",
+      "High & Low Level Audio Alarms",
+      "Ultra-Low Power Standby Consumption",
+      "Stainless Steel Non-Corrosive Probes",
+      "Shock-Free Extra-Low Sensor Voltages",
+      "Simple Wall-Mountable Panel Enclosure",
+      "Supports Long Cable Extensions (50m+)",
+      "Zebra Sump & Overhead Dual Checking",
+      "Industrial Telemetry Port Integration"
+    ],
+    "howItWorksTitle": "How Digital Water Level Indicators Work",
+    "howItWorks": [
+      "Level sensor probes (stainless steel conductivity or magnetic floats) are suspended at different depths inside the reservoir.",
+      "The controller panel sends safe, extra-low DC voltage signals down the sensing circuit.",
+      "As the rising water level touches the corresponding probes, electrical loops are sequentially closed.",
+      "The microprocessor reads these loop signals and displays the exact level (e.g. 20%, 40%, 60%, 80%, 100%) on the bright LED panel.",
+      "If the level touches the 100% (High) or 20% (Low) probes, it triggers an audio buzzer warning."
+    ],
+    "benefitsTitle": "Benefits of Liquid Depth indicators",
+    "benefits": [
+      "Immediate Depth Checks: Always know the exact status of your reserves without opening tank lids.",
+      "Overflow Prevention Alert: Loud audio buzzer tells you to turn off the pump, preventing overflows.",
+      "Underflow Pump Safety: Alerts you to critical depletion so you can switch pumps off before dry running.",
+      "Completely Maintenance-Free: Premium stainless steel probes do not rust, scale, or require cleaning."
+    ],
+    "applicationsTitle": "Applications of Digital Water Level Indicators",
+    "applications": [
+      "Home Overhead Tanks: Keeps the household updated on overhead reserves and limits overflows.",
+      "Underground Storage Sumps: Monitors baseline water reserves before switching booster pumps on.",
+      "Hotel & Commercial Pools: Continuous monitoring of deep reservoir balance levels.",
+      "Industrial Silos: Monitors chemical and industrial water columns in processing environments."
+    ],
+    "whyChooseTitle": "Why Choose SKM Technologies",
+    "whyChoose": [
+      "Uncompromising Safety: Probes operate on 5V DC, completely eliminating any risk of electric shock.",
+      "Bright LED display: Legible text and bright columns clearly visible even in dark corridors or sumps.",
+      "Full Package Installation: Certified technicians install the panel, lay high-quality sensors, and verify accuracy."
+    ],
+    "specs": [
+      { "label": "Display Type", "val": "LED Bar Graph / Segment", "icon": "visibility" },
+      { "label": "Sensor Signal", "val": "5V DC (Shock Proof)", "icon": "bolt" },
+      { "label": "Cable Range", "val": "Supports up to 80m cables", "icon": "cable" },
+      { "label": "Panel Type", "val": "Compact Wall-Mount ABS", "icon": "grid_view" }
+    ]
+  },
+  {
+    "id": "water-alarm",
+    "slug": "water-alarm",
+    "title": "Smart Water Alarm",
+    "h1Heading": "Smart Water Alarm",
+    "seoMetaTitle": "Smart Water Overflow Alarm | Water Supply Alert Buzzer | SKM Technologies",
+    "seoMetaDescription": "SKM Technologies Smart Water Alarm alerts you immediately with loud buzzers or voice alerts when supply begins or water tanks reach overflow limits.",
+    "seoKeywords": "water alarm, municipal water alarm, overflow buzzer, tank full alarm, water overflow alarm, home water buzzer, water supply alert system, low-cost water alarm",
+    "openGraphTitle": "Smart Water Alarm | SKM Technologies",
+    "openGraphDescription": "Instant audio buzzers and voice alerts for municipal supply availability or overhead tank limits.",
+    "image": "/products/water_alarm.jpeg",
+    "description": "An essential conservation device, the SKM Technologies Smart Water Alarm alerts you with a loud voice message or buzzer when municipal supply line pressure begins, or when overhead tanks reach capacity limits, prompting manual motor closure.\n\nCompact, battery-efficient, and easy to deploy, this alarm utilizes corrosion-resistant copper or stainless steel probes to detect water levels, saving thousands of liters of clean water and preventing wall dampness.",
+    "featuresTitle": "Features of Smart Water Alarm",
+    "features": [
+      "Loud Clear Voice / Buzzer Warning Alert",
+      "Immediate municipal Supply Detection",
+      "Instant Tank Overflow Alerts",
+      "Ultra-Low Power Standby Draw",
+      "Corrosion-Resistant Probe Terminals",
+      "Shock-Proof Battery-Powered Operation",
+      "Compact and Aesthetic Wall Enclosure",
+      "Simple Cable Connections (Up to 30m)",
+      "Fitted with Power Indicator LEDs",
+      "Affordable B2B & Residential Protection"
+    ],
+    "howItWorksTitle": "How Smart Water Alarms Work",
+    "howItWorks": [
+      "The sensor probes are mounted inside the overhead tank near the overflow pipe inlet, or directly on the inlet municipal supply tap.",
+      "The compact alarm panel is mounted in an active area like a kitchen, lobby, or near the pump motor starter switch.",
+      "When water touches the sensor probes, it completes a simple, low-voltage conductive loop.",
+      "The internal sound processor immediately triggers a loud alert: 'Water tank is full, please switch off the motor.'",
+      "The user can easily turn off the motor starter manually, ensuring complete water conservation."
+    ],
+    "benefitsTitle": "Benefits of Water Supply Alerts",
+    "benefits": [
+      "Water & Power Conservation: Prevents thousands of liters of clean water from spilling over the terrace.",
+      "No Wall Dampness: Keeps overflow water from dripping onto walls, avoiding paint damage and structural decay.",
+      "Immediate Municipal Alert: Informs you the moment municipal supply is active, letting you fill reserves on time.",
+      "Low Cost Deployment: Provides basic, high-value water automation at a fraction of full-system controller costs."
+    ],
+    "applicationsTitle": "Applications of Smart Water Alarms",
+    "applications": [
+      "Overhead Home Tanks: Alerts when full to avoid structural water spillage.",
+      "Municipal Pipeline Corridors: Sound notifications on supply arrival, avoiding missed timing.",
+      "Evaporative Air Coolers: Sounds a warning when filling the water sump manually, preventing kitchen spills.",
+      "Drainage Sump channels: Warns of critical blockage and overflow limit leaks."
+    ],
+    "whyChooseTitle": "Why Choose SKM Technologies",
+    "whyChoose": [
+      "Loud Voice Driver: Clear 85dB voice message ensures the alert is heard easily across multiple rooms.",
+      "Months on battery: Energy efficient circuit allows the unit to run for up to a year on a single 9V battery.",
+      "Premium Probes: Bundled with durable, corrosion-resistant non-magnetic sensor probes."
+    ],
+    "specs": [
+      { "label": "Power Source", "val": "9V DC Battery / 220V AC", "icon": "bolt" },
+      { "label": "Buzzer Volume", "val": "85 dB at 1 meter distance", "icon": "volume_up" },
+      { "label": "Sensor Type", "val": "Corrosion-resistant copper probes", "icon": "sensors" },
+      { "label": "Enclosure", "val": "Compact Wall-Mount", "icon": "grid_view" }
+    ]
+  }
+]
