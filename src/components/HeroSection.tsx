@@ -30,8 +30,7 @@ const slides: SlideData[] = [
     desc: "Digital Level Indicators providing reliable water automation and continuous monitoring for critical infrastructure.",
     ctaText: "View Products",
     ctaLink: "/products",
-    imgSrc:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuAc3hbxbX5lMxIyDxKDBQEnw2XLr7VL7Fh599jp4ApcBbPhxwkKCDj09sxaubA7hEvrS0xA0_pJKCjcG11vpAKxdy-1pQjsjJmgMC7Rbr0uQx7X9ISHqa3Wbt5-5RkPZD_f3_L7Rq7_WVe_VA_Yl7jnpWA7LWxmeY-csAdsZEcovwXl8FCCc0RpJ9N3h6T6Gw_DsvH1q_w-BC4iEAZiy_iAAJzn5OlLCRQCAUxpK9iiiyRdIA7v9zE6gMivJ6zvTRVjQasPDfRguSqP",
+    imgSrc: "/home/p1.webp",
     calloutBadge: "Sensor Array",
     calloutText: "ACTIVE • 99.8%",
     calloutPos: "top-[15%] right-[10%]",
@@ -49,8 +48,7 @@ const slides: SlideData[] = [
     desc: "Auto Pump Controllers engineered for seamless integration, minimizing downtime and ensuring operational continuity.",
     ctaText: "Learn More",
     ctaLink: "/about",
-    imgSrc:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuAjScnOEvydDjN5cUUM-fn3Xs7VTQrHp0R_INppgoZMj3DDstzBA9MUyHD1qML4l_-fk1jqMzabbLBUmhU61_j8DxT2U1r18Camstsaf56nnRhzchDwcboMra-_hRyhjXEVjWiHKB6DUHUAT8d6faX3BvOADjb6Ks8uzYkwXXd8ZepNLGvxCcc4gN82exwSf-P2s_oetzeDk_fo5Mz_6HIXMURCaMnpUxjv6GM8oPzCIeyvbPc9yVPmDXp0jzW1B0s5mlNlf8AU8O49",
+    imgSrc: "/home/p2.webp",
     calloutBadge: "Pump Logic",
     calloutText: "AUTO-SYNC",
     calloutPos: "bottom-[25%] right-[15%]",
@@ -68,8 +66,7 @@ const slides: SlideData[] = [
     desc: "Robust automation and security frameworks designed with meticulous attention to structural and functional utility.",
     ctaText: "Contact Us",
     ctaLink: "/contact",
-    imgSrc:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuCRqZEw13xwemuXAMcgL-njPd5dVkG6YCoQVfxi4PZHzmlwKbYkLCMbBnhjU8PFWGTT5hlPnmnPa8GjPRPm9mU1JhhDaf9ef8vSa8imFgGkWKaro0xGdMTSveV3WQJS907kDrWgaEtsqFv9IfJv7XOjNYcnjEneOVBkyu2dlnZ8ArQ_CN1ZumUbr9ENpb3l4Ax_N5vZJSHreBymtmhN18QXNU-WgteH5PcTW_wijjEtRh2twyLX3mI0zkGNgLCiSGRJfXgqMUevnZJj",
+    imgSrc: "/home/p3.webp",
     calloutBadge: "Diagnostics",
     calloutText: "SYSTEM NOMINAL",
     calloutPos: "top-[30%] left-[5%]",
