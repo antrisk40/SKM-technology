@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Accordion from "@/components/Accordion";
+import HeroSection from "@/components/HeroSection";
 
 export default function Home() {
   const categories = [
@@ -53,49 +54,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col w-full">
-      {/* Hero Section */}
-      <section className="relative bg-surface-container-low border-b border-outline-variant overflow-hidden">
-        <div className="absolute inset-0 blueprint-bg opacity-40"></div>
-        <div className="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-xxl md:py-[80px] grid grid-cols-1 lg:grid-cols-2 gap-xl items-center relative z-10">
-          <div className="flex flex-col gap-md">
-            <div className="inline-flex items-center gap-xs bg-surface-container-high px-sm py-xs rounded w-max border border-outline-variant">
-              <span className="material-symbols-outlined text-primary text-sm fill">verified</span>
-              <span className="font-sans text-label-md text-primary font-semibold tracking-wider uppercase">
-                Industrial Grade Solutions
-              </span>
-            </div>
-            <h1 className="font-sans text-display-lg text-primary tracking-tight font-bold leading-tight">
-              SKM Technologies
-            </h1>
-            <p className="font-sans text-body-lg text-on-surface-variant max-w-[600px] leading-relaxed">
-              Providing Reliable Water Automation, Security Surveillance and Access Control Solutions for Homes, Apartments, Commercial Buildings and Industries.
-            </p>
-            <div className="flex flex-wrap gap-md mt-sm">
-              <Link
-                href="/products"
-                className="bg-primary text-on-primary font-sans text-label-md px-xl py-sm rounded hover:bg-primary-container transition-micro uppercase tracking-wider shadow-sm flex items-center gap-xs"
-              >
-                View Products
-                <span className="material-symbols-outlined text-sm">arrow_forward</span>
-              </Link>
-              <Link
-                href="/contact"
-                className="bg-transparent text-primary border border-primary font-sans text-label-md px-xl py-sm rounded hover:bg-primary-fixed hover:border-primary-container transition-micro uppercase tracking-wider"
-              >
-                Contact Us
-              </Link>
-            </div>
-          </div>
-          <div className="relative mt-xl lg:mt-0 flex justify-center">
-            <div className="absolute -inset-4 bg-primary/5 border border-primary/10 rounded-lg transform rotate-2"></div>
-            <img
-              alt="Industrial engineering team discussing plans in a modern manufacturing facility with blueprint aesthetics."
-              className="relative w-full max-w-[560px] h-auto object-cover rounded shadow-md border border-outline-variant transition-micro hover:scale-[1.01]"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRZICADB2HuRrFn1JwOzOBOSPiJBQz3N-HTGoAEm-K9Y0D_y_8OnuXJM_24TBcKUr6Up_NXGcfwvHZaHNg1UR3oBvzOWKlPaXpoPviobuKuVNeqTsKiREKsVcZCIK86HnHU5-okK9Gn1CiH_ZIZ9j5DV1F1rvoyosjtt6aypO8-zAleGMIHaDB9l_6isC5VnfTfmDUUKSYyL8VaS5FxH9zyZHF6tD1o5gNtlmAEhEEBAhvOL_0oNIQbQ3PANZ3cx8FKBcr2QhQ6CHK"
-            />
-          </div>
-        </div>
-      </section>
+      <HeroSection />
 
       {/* About Summary Section */}
       <section className="py-xxl md:py-[80px] bg-surface border-b border-outline-variant" id="about">

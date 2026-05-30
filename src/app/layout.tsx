@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import EntranceAnimation from "@/components/EntranceAnimation";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -32,6 +33,9 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen bg-background text-on-surface font-sans antialiased flex flex-col selection:bg-primary-container selection:text-on-primary">
+        {/* Session-based premium Entrance Animation */}
+        <EntranceAnimation />
+
         {/* Persistent Sticky responsive Header */}
         <Header />
         

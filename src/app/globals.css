@@ -109,3 +109,242 @@ html, body {
   max-width: 100%;
   overflow-x: hidden;
 }
+
+/* Entrance Animation Styles */
+.entrance-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  animation: entranceGridMove 20s linear infinite;
+}
+
+@keyframes entranceGridMove {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(40px); }
+}
+
+.entrance-pulse-overlay {
+  animation: entrancePulseOpacity 4s ease-in-out infinite;
+}
+
+@keyframes entrancePulseOpacity {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 0.45; }
+}
+
+.entrance-logo-enter {
+  animation: entranceLogoReveal 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+  transform: scale(0.9) translateY(20px);
+}
+
+@keyframes entranceLogoReveal {
+  0% { opacity: 0; transform: scale(0.9) translateY(20px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.entrance-loading-bar-container {
+  width: 240px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  margin-top: 32px;
+  opacity: 0;
+  animation: entranceFadeIn 1s ease 1s forwards;
+}
+
+.entrance-loading-bar-fill {
+  height: 100%;
+  background: #ffffff;
+  width: 0%;
+  animation: entranceFillBar 3.5s ease-out forwards;
+}
+
+@keyframes entranceFillBar {
+  0% { width: 0%; }
+  40% { width: 30%; }
+  70% { width: 80%; }
+  100% { width: 100%; }
+}
+
+@keyframes entranceFadeIn {
+  to { opacity: 1; }
+}
+
+.entrance-text-fade {
+  opacity: 0;
+  animation: entranceFadeIn 1s ease 1.5s forwards;
+}
+
+.entrance-status-text {
+  font-family: monospace;
+  letter-spacing: 0.1em;
+}
+
+/* Card Deck Hero Animations */
+@keyframes slideInRight {
+    from { opacity: 0; transform: translateX(50px) scale(0.95); }
+    to { opacity: 1; transform: translateX(0) scale(1); }
+}
+@keyframes fadeUpText {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulseGlow {
+    0% { box-shadow: 0 0 10px rgba(11, 61, 145, 0.2); }
+    50% { box-shadow: 0 0 25px rgba(11, 61, 145, 0.6); }
+    100% { box-shadow: 0 0 10px rgba(11, 61, 145, 0.2); }
+}
+@keyframes panParallax {
+    0% { background-position: 0% 0%; }
+    100% { background-position: 100% 100%; }
+}
+@keyframes scanline {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100%); }
+}
+
+.bg-tech-parallax {
+    background-image: 
+        linear-gradient(rgba(11, 61, 145, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(11, 61, 145, 0.08) 1px, transparent 1px);
+    background-size: 50px 50px;
+    animation: panParallax 40s linear infinite alternate;
+}
+
+.glitch-scan {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 50%, rgba(255,255,255,0.05) 51%, transparent 100%);
+    background-size: 100% 4px;
+    pointer-events: none;
+    z-index: 5;
+    mix-blend-mode: overlay;
+}
+.glitch-scan::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 10%;
+    background: linear-gradient(to bottom, transparent, rgba(11, 61, 145, 0.1), transparent);
+    animation: scanline 6s linear infinite;
+}
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px 0 rgba(11, 61, 145, 0.1);
+}
+
+.text-stack {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.hero-text-item {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.hero-text-item.active {
+    position: relative;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.perspective-1000 {
+    perspective: 1000px;
+}
+.deck-card {
+    position: absolute;
+    inset: 0;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 15px 35px -5px rgba(11, 61, 145, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.8s ease;
+    transform-origin: center center;
+    background-color: #fff;
+}
+.deck-card.active {
+    z-index: 3;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    opacity: 1;
+}
+.deck-card.next {
+    z-index: 2;
+    transform: translate(var(--x), var(--y)) rotate(var(--rotation)) scale(0.95);
+    opacity: 0.85;
+}
+.deck-card.prev {
+    z-index: 1;
+    transform: translate(calc(var(--x) * -1.5), calc(var(--y) * 1.5)) rotate(calc(var(--rotation) * -1.5)) scale(0.9);
+    opacity: 0.6;
+}
+.deck-card.slide-out {
+    z-index: 4;
+    transform: translate(120%, -10%) rotate(15deg) scale(1.05);
+    opacity: 0;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease 0.1s;
+}
+.deck-card.slide-out-left {
+    z-index: 4;
+    transform: translate(-120%, 10%) rotate(-15deg) scale(1.05);
+    opacity: 0;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease 0.1s;
+}
+.deck-card.prev-snap {
+    z-index: 1;
+    transform: translate(calc(var(--x) * -1.5), calc(var(--y) * 1.5)) rotate(calc(var(--rotation) * -1.5)) scale(0.9);
+    opacity: 0;
+    transition: none;
+}
+
+.tech-callout-panel {
+    background: rgba(11, 61, 145, 0.9);
+    color: white;
+    border-left: 3px solid #8dadff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    animation: pulseGlow 4s infinite;
+}
+
+.instrument-nav button {
+    position: relative;
+    overflow: hidden;
+}
+.instrument-nav button::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid rgba(11, 61, 145, 0.3);
+    border-radius: inherit;
+    transition: all 0.3s;
+}
+.instrument-nav button:hover::before {
+    border-color: rgba(11, 61, 145, 0.8);
+    transform: scale(1.1);
+}
+.instrument-dot {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.instrument-dot.active {
+    width: 24px;
+    background-color: #0b3d91;
+    box-shadow: 0 0 8px rgba(11, 61, 145, 0.5);
+}
+
+
+
